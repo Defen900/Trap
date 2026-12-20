@@ -1,0 +1,32 @@
+# Звук из ресурспака (assets/trap/sounds.json -> "alarm")
+sound:
+  key: "trap:alarm"
+  # volume > 1 увеличивает дальность слышимости (примерно 16 * volume блоков)
+  volume: 3.0
+  pitch: 1.0
+
+# Кулдаун ловушки в секундах (длина вашего звука ~19 сек, чтобы не накладывался)
+cooldown-seconds: 20
+
+# Эффекты на того, кто наступил. Формат: ТИП:секунды:уровень (уровень с 0)
+effects:
+  - "BLINDNESS:5:0"
+  - "SLOWNESS:8:1"
+
+# Урон в сердцах-половинках (0 = выключить)
+damage: 0.0
+
+# Сообщения (MiniMessage). Пустая строка = не показывать
+messages:
+  victim: "<red>Вы попали в ловушку!"
+  alert: "<yellow>Ловушка <white><trap></white> сработала: <white><player></white>"
+
+# Слать админам (soundtrap.admin) уведомление
+notify-admins: true
+
+# Автоотправка ресурспака при заходе. Оставьте url пустым, если раздаёте пак иначе.
+resource-pack:
+  url: ""
+  sha1: ""
+  force: false
+  prompt: "<gray>Ресурспак со звуком ловушки"
