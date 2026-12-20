@@ -1,0 +1,17 @@
+name: SoundTrap
+version: '${project.version}'
+main: dev.trap.TrapPlugin
+api-version: '26.3'
+folia-supported: true
+description: Ловушки со звуком (нажимные плиты и растяжки)
+commands:
+  trap:
+    description: Управление ловушками
+    usage: /trap <add|remove|list|test|reload>
+    permission: soundtrap.admin
+permissions:
+  soundtrap.admin:
+    default: op
+  soundtrap.bypass:
+    description: Не срабатывает на ловушки
+    default: false
